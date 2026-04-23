@@ -58,6 +58,12 @@ Amazon es un claro ejemplo de empresa que sustituye al mercado, ya que internali
 <p>
 Esto permite mayor eficiencia, coordinación y control sobre la calidad del servicio.
 </p>
+<p>
+Esto se relaciona con la teoría de los costos de transacción de Coase, donde las empresas surgen para minimizar los costos asociados al uso del mercado.
+</p>
+<p>
+Desde la perspectiva de la Organización Industrial, la decisión de integrar procesos dentro de la empresa responde al equilibrio entre costos de transacción y costos de coordinación. A medida que la empresa crece e internaliza actividades, disminuyen los costos de mercado, pero aumentan los costos internos de coordinación, por lo que existe un punto óptimo de integración.
+</p>
 </div>
 
 <div class="section">
@@ -75,16 +81,29 @@ Esto le permite reducir tiempos de entrega, mejorar la experiencia del cliente y
 <p>Haz clic para ver cómo Amazon reduce costos:</p>
 
 <button onclick="mostrar()">Mostrar análisis</button>
-
+<button onclick="optimo()">Ver punto óptimo</button>
+    
 <p id="resultado"></p>
 </div>
 
 <script>
 function mostrar() {
     document.getElementById("resultado").innerHTML =
-    "Amazon reduce costos de transacción al controlar logística, almacenamiento y distribución, evitando depender del mercado externo.";
+    "🔹 A baja integración: altos costos de transacción y bajos costos de coordinación.<br><br>" +
+    "🔹 A alta integración: bajos costos de transacción pero altos costos de coordinación.<br><br>" +
+    "👉 Punto óptimo: nivel donde la suma de ambos costos es mínima.";
+}
+    function optimo() {
+    document.getElementById("resultado").innerHTML =
+    "El punto óptimo de integración ocurre cuando los costos de transacción y coordinación se equilibran, minimizando el costo total de la empresa.";
 }
 </script>
+    <div class="section">
+    <h2>4. Conclusión</h2>
+    <p>
+    Amazon es un ejemplo claro de empresa que reduce costos de transacción mediante integración vertical, lo que le permite mayor eficiencia, control y competitividad en el mercado.
+    </p>
+</div>
 </div>
 </body>
 </html>
